@@ -112,7 +112,7 @@ Open <a href="https://freddricklogan.github.io/verifiable-academic-credentials/"
 **Project and Framework Index**
 
 [I. Data Architecture &amp; Machine Learning](#data-ml) &mdash; 13 projects<br>
-[II. Cloud Infrastructure &amp; Security](#cloud-security) &mdash; 9 projects<br>
+[II. Cloud Infrastructure &amp; Security](#cloud-security) &mdash; 10 projects<br>
 [III. Educational Technology Systems](#edtech-systems) &mdash; 12 projects<br>
 [IV. Interactive Learning Resources](#learning-resources) &mdash; 11 resources<br>
 [V. Developer Tooling](#developer-tooling) &mdash; 2 projects<br>
@@ -180,7 +180,7 @@ Open <a href="https://freddricklogan.github.io/verifiable-academic-credentials/"
 <a href="#project-portfolio">&#8679; Return to Index</a><br>
 <sub>Jump to: <a href="#data-ml">I</a> &middot; <a href="#cloud-security">II</a> &middot; <a href="#edtech-systems">III</a> &middot; <a href="#learning-resources">IV</a> &middot; <a href="#developer-tooling">V</a> &middot; <a href="#executive-programme">VI</a></sub>
 
-<h2 id="cloud-security">II. Cloud Infrastructure &amp; Security <sub>(9 projects)</sub></h2>
+<h2 id="cloud-security">II. Cloud Infrastructure &amp; Security <sub>(10 projects)</sub></h2>
 
 <table border="0">
 <tr>
@@ -194,6 +194,10 @@ Open <a href="https://freddricklogan.github.io/verifiable-academic-credentials/"
 <tr>
 <td width="150"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=300&amp;h=180&amp;q=80" width="150" alt="Unsplash technology photograph for Cloud Architecture Designer" /></td>
 <td valign="top"><img src="https://img.shields.io/badge/%20-%20-f59e0b" width="12" height="12" alt="graphite palette" title="graphite palette" /> <b><a href="https://freddricklogan.github.io/cloud-architecture-designer/">Cloud Architecture Designer</a></b><br />Drag-and-drop AWS architecture builder with an automated Well-Architected review.<br /><sub><b>Tech:</b> JavaScript, HTML5 Canvas</sub><br /><sub><a href="https://github.com/Freddricklogan/cloud-architecture-designer">Source</a> &middot; <a href="https://github.com/Freddricklogan/cloud-architecture-designer/blob/main/docs/CASE_STUDY.md">Case study</a></sub><br /><img src="https://img.shields.io/badge/tier-Flagship-58a6ff" alt="Tier: Flagship" height="16" /> <a href="https://github.com/Freddricklogan/cloud-architecture-designer/actions/workflows/deploy.yml"><img src="https://github.com/Freddricklogan/cloud-architecture-designer/actions/workflows/deploy.yml/badge.svg" alt="CI status for Cloud Architecture Designer" height="16" /></a></td>
+</tr>
+<tr>
+<td width="150"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=300&amp;h=180&amp;q=80" width="150" alt="Technology photograph for Safe Counts" /></td>
+<td valign="top"><img src="https://img.shields.io/badge/%20-%20-a3e635" width="12" height="12" alt="graphite palette" title="graphite palette" /> <b><a href="https://freddricklogan.github.io/rattle-safe-counts/">Safe Counts (Verified Privacy Reporting)</a></b><br />Report tool that never prints a count from 1 to 4, with the rule written as contracts for Anthropic&#x27;s Rattle verifying compiler.<br /><sub><b>Tech:</b> Rattle, AnTT, Rust</sub><br /><sub><a href="https://github.com/Freddricklogan/rattle-safe-counts">Source</a> &middot; <a href="https://github.com/Freddricklogan/rattle-safe-counts/blob/main/docs/CASE_STUDY.md">Case study</a></sub><br /><img src="https://img.shields.io/badge/tier-Showcase-3fb950" alt="Tier: Showcase" height="16" /> <a href="https://github.com/Freddricklogan/rattle-safe-counts/actions/workflows/deploy.yml"><img src="https://github.com/Freddricklogan/rattle-safe-counts/actions/workflows/deploy.yml/badge.svg" alt="CI status for Safe Counts (Verified Privacy Reporting)" height="16" /></a></td>
 </tr>
 <tr>
 <td width="150"><img src="https://images.unsplash.com/photo-1580584126903-c17d41830450?auto=format&amp;fit=crop&amp;w=300&amp;h=180&amp;q=80" width="150" alt="Technology photograph for Cybersecurity Incident Dashboard" /></td>
