@@ -89,6 +89,20 @@ projects:
     image: 1484557052118-f32bd25b45b5
     alt: Technology photograph for SIEM Log Analyzer
     theme: graphite
+  - repo: rattle-safe-counts
+    title: Safe Counts (Verified Privacy Reporting)
+    section: II
+    tier: T2
+    live: "https://freddricklogan.github.io/rattle-safe-counts/"
+    case_study: docs/CASE_STUDY.md
+    ci: true
+    status: in-progress
+    description: Report tool that never prints a count from 1 to 4, with the rule written as contracts for Anthropic's Rattle verifying compiler.
+    tech: Rattle, AnTT, Rust
+    image: 1550751827-4bd374c3f58b
+    alt: Technology photograph for Safe Counts
+    theme: graphite
+    accent: secondary
   - repo: verifiable-academic-credentials
     title: Verifiable Academic Credentials
     section: III
